@@ -30,7 +30,7 @@
   "author": "Stefan Pfaffel <spfaffel@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "@discue/paddle-integration-mongodb": "0.26.0",
+    "@discue/paddle-integration-mongodb": "1.0.0",
     "express": "^5.3.0",
     "puppeteer": "26.3.0"
   },
