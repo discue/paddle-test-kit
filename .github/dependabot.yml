@@ -1,18 +1,25 @@
 version: 2
 updates:
-  - package-ecosystem: npm
-    assignees:
-      - stfsy
-    directory: /
-    schedule:
-      interval: weekly
-    versioning-strategy: increase
-    ignore:
-      - dependency-name: chai
-
-  - package-ecosystem: github-actions
-    assignees:
-      - stfsy
-    directory: /
-    schedule:
-      interval: weekly
+- package-ecosystem: npm
+  assignees:
+  - stfsy
+  directory: /
+  schedule:
+    interval: weekly
+  versioning-strategy: increase
+  ignore:
+  - dependency-name: chai
+  groups:
+    all-npm-deps:
+      patterns:
+      - "*"
+- package-ecosystem: github-actions
+  assignees:
+  - stfsy
+  directory: /
+  schedule:
+    interval: weekly
+  groups:
+    all-github-actions:
+      patterns:
+      - "*"
