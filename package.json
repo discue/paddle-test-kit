@@ -30,7 +30,7 @@
   "author": "Stefan Pfaffel <spfaffel@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "@discue/paddle-integration-mongodb": "0.26.0",
+    "@discue/paddle-integration-mongodb": "1.0.0",
     "express": "^5.3.0",
     "puppeteer": "26.3.0"
   },
@@ -39,11 +39,11 @@
     "@types/chai": "^5.2.3",
     "body-parser": "^2.4.0",
     "chai": "^4",
-    "eslint": "^10.16.0",
-    "globals": "^17.15.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "mocha": "^12.0.3",
-    "nodemon": "^3.1.14",
+    "nodemon": "^3.1.15",
     "nyc": "^18.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
